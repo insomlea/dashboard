@@ -25985,5 +25985,1610 @@
         "losing"
       ]
     }
+  },
+  "airplane_mechanic_overalls_wrench.png": {
+    "filename": "airplane_mechanic_overalls_wrench.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/airplane_mechanic_overalls_wrench.png",
+    "description": "A worker in overalls and work gloves holds up a wrench and an airplane, suggesting manual labor or aircraft maintenance.",
+    "tags": [
+      "working",
+      "work",
+      "workshop"
+    ]
+  },
+  "albert_pujols_jersey_question_marks.png": {
+    "filename": "albert_pujols_jersey_question_marks.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/albert_pujols_jersey_question_marks.png",
+    "description": "A bird holds a sign advertising Albert's pizza while wearing boxing gloves.",
+    "tags": [
+      "pizza",
+      "boxing",
+      "advertising"
+    ]
+  },
+  "apple_harvest_basket_farmer.png": {
+    "filename": "apple_harvest_basket_farmer.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/apple_harvest_basket_farmer.png",
+    "description": "A bird holds a basket of apples in one arm while triumphantly raising a large shiny apple in the other hand.",
+    "tags": [
+      "fall",
+      "sunshine",
+      "apples"
+    ]
+  },
+  "artist_easel_painting_cat.png": {
+    "filename": "artist_easel_painting_cat.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/artist_easel_painting_cat.png",
+    "description": "A character holds a calendar or notepad while pointing upward with a pencil.",
+    "tags": [
+      "writing",
+      "work",
+      "planning"
+    ]
+  },
+  "astronaut_space_capsule_st_louis.png": {
+    "filename": "astronaut_space_capsule_st_louis.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/astronaut_space_capsule_st_louis.png",
+    "description": "A bird in an astronaut suit riding a rocket labeled 'Made in St. Louis' and giving a thumbs up.",
+    "tags": [
+      "space_exploration",
+      "space",
+      "traveling"
+    ]
+  },
+  "banker_money_bag_bills.png": {
+    "filename": "banker_money_bag_bills.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/banker_money_bag_bills.png",
+    "description": "A man in a gray suit holds two children dressed in yellow clothing, appearing to be celebrating or posing together.",
+    "tags": [
+      "family",
+      "children"
+    ]
+  },
+  "baseball_coach_clipboard_spring.png": {
+    "filename": "baseball_coach_clipboard_spring.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/baseball_coach_clipboard_spring.png",
+    "description": "A delivery person or mail carrier holding a clipboard and making a peace sign while standing on grass.",
+    "tags": [
+      "spring",
+      "delivery",
+      "work"
+    ]
+  },
+  "baseball_outfielder_catching_fly_balls.png": {
+    "filename": "baseball_outfielder_catching_fly_balls.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/baseball_outfielder_catching_fly_balls.png",
+    "description": "A bird in baseball uniform leaping high to catch a fly ball with a glove, with baseballs scattered around.",
+    "tags": [
+      "spring",
+      "baseball",
+      "playing"
+    ]
+  },
+  "beer_mug_bowtie_sandals.png": {
+    "filename": "beer_mug_bowtie_sandals.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/beer_mug_bowtie_sandals.png",
+    "description": "A cheerful character holds a large mug of beer with foam overflowing.",
+    "tags": [
+      "beer",
+      "drinking",
+      "bar"
+    ]
+  },
+  "birthday_cake_many_candles.png": {
+    "filename": "birthday_cake_many_candles.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/birthday_cake_many_candles.png",
+    "description": "A bird emerging from a large multi-layered cake with outstretched arms, wearing a straw hat.",
+    "tags": [
+      "cake",
+      "birthday",
+      "celebration"
+    ]
+  },
+  "blonde_wig_red_dress_stl_flag.png": {
+    "filename": "blonde_wig_red_dress_stl_flag.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/blonde_wig_red_dress_stl_flag.png",
+    "description": "A bird character with long blonde hair wearing a red dress and pearl necklace holds a flag reading 'STL' while striking an enthusiastic pose with stars around it.",
+    "tags": [
+      "city"
+    ]
+  },
+  "blood_donation_nurse.png": {
+    "filename": "blood_donation_nurse.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/blood_donation_nurse.png",
+    "description": "A character holds up a pair of pink underwear or clothing item on a clothesline.",
+    "tags": [
+      "laundry"
+    ]
+  },
+  "boy_scout_salute_uniform.png": {
+    "filename": "boy_scout_salute_uniform.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/boy_scout_salute_uniform.png",
+    "description": "A bird character holding a large pink ice cream cone and appearing excited or enthusiastic about it.",
+    "tags": [
+      "summer",
+      "hot",
+      "ice_cream"
+    ]
+  },
+  "budweiser_beer_bottle_celebration.png": {
+    "filename": "budweiser_beer_bottle_celebration.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/budweiser_beer_bottle_celebration.png",
+    "description": "A cartoon bird character holds up a beer bottle while wearing casual summer attire and a baseball cap.",
+    "tags": [
+      "summer",
+      "baseball"
+    ]
+  },
+  "business_travel_suitcases_bowtie.png": {
+    "filename": "business_travel_suitcases_bowtie.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/business_travel_suitcases_bowtie.png",
+    "description": "A bird character carrying two large cardboard boxes, appearing to be moving or delivering packages.",
+    "tags": [
+      "moving",
+      "work",
+      "shipping"
+    ]
+  },
+  "cape_girardeau_traveler_dice.png": {
+    "filename": "cape_girardeau_traveler_dice.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/cape_girardeau_traveler_dice.png",
+    "description": "A bird in business attire carries a suitcase while holding a mobile phone and an arrow sign labeled 'HOPE', suggesting optimism about future opportunities or travel.",
+    "tags": [
+      "traveling",
+      "work",
+      "shopping"
+    ]
+  },
+  "cardinals_baseball_i_love_stl.png": {
+    "filename": "cardinals_baseball_i_love_stl.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/cardinals_baseball_i_love_stl.png",
+    "description": "A bird dressed as a baseball player wearing a St. Louis Cardinals uniform with an 'I love STL' shirt.",
+    "tags": [
+      "spring",
+      "baseball",
+      "baseball_stadium"
+    ]
+  },
+  "cardinals_baseball_opening_day_foam_finger.png": {
+    "filename": "cardinals_baseball_opening_day_foam_finger.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/cardinals_baseball_opening_day_foam_finger.png",
+    "description": "A cheerful bird character wearing red clothing and a foam finger cheering enthusiastically.",
+    "tags": [
+      "cheering"
+    ]
+  },
+  "cardinals_baseball_reading_roster.png": {
+    "filename": "cardinals_baseball_reading_roster.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/cardinals_baseball_reading_roster.png",
+    "description": "A bird in St. Louis Cardinals gear proudly holds up a fishing line with a catch.",
+    "tags": [
+      "baseball",
+      "fishing"
+    ]
+  },
+  "cardinals_baseball_teddy_bear.png": {
+    "filename": "cardinals_baseball_teddy_bear.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/cardinals_baseball_teddy_bear.png",
+    "description": "A baseball player in a red uniform holds a bat and carries a baby while in an excited pose.",
+    "tags": [
+      "spring",
+      "baseball",
+      "playing"
+    ]
+  },
+  "carrying_old_television_set.png": {
+    "filename": "carrying_old_television_set.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/carrying_old_television_set.png",
+    "description": "A bird holds an old-fashioned television set with rabbit ear antennas while appearing surprised or confused.",
+    "tags": [
+      "watching_tv"
+    ]
+  },
+  "census_taker_clipboard_confused.png": {
+    "filename": "census_taker_clipboard_confused.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/census_taker_clipboard_confused.png",
+    "description": "A bird character dressed as a detective or inspector, holding a clipboard and scratching his head with a large question mark above, expressing confusion or puzzlement.",
+    "tags": [
+      "investigating",
+      "mystery",
+      "detective_work"
+    ]
+  },
+  "chef_hat_cookbook_cooking.png": {
+    "filename": "chef_hat_cookbook_cooking.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/chef_hat_cookbook_cooking.png",
+    "description": "A chef character holds an open cookbook while cooking.",
+    "tags": [
+      "cooking",
+      "kitchen",
+      "reading"
+    ]
+  },
+  "chinese_new_year_dragon.png": {
+    "filename": "chinese_new_year_dragon.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/chinese_new_year_dragon.png",
+    "description": "A person is flying a red and yellow kite against a blue sky with clouds.",
+    "tags": [
+      "spring",
+      "sunshine",
+      "flying_kite"
+    ]
+  },
+  "cicada_swarm_summer_infestation.png": {
+    "filename": "cicada_swarm_summer_infestation.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/cicada_swarm_summer_infestation.png",
+    "description": "A character is overwhelmed and covered by multiple insects landing on and surrounding them.",
+    "tags": [
+      "summer",
+      "insects",
+      "outdoor"
+    ]
+  },
+  "confused_bridge_sign_question_marks.png": {
+    "filename": "confused_bridge_sign_question_marks.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/confused_bridge_sign_question_marks.png",
+    "description": "A person holding a sign that reads 'PPP BRIDGE' while standing among scattered papers and documents.",
+    "tags": [
+      "work",
+      "business"
+    ]
+  },
+  "construction_blueprints_hard_hat.png": {
+    "filename": "construction_blueprints_hard_hat.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/construction_blueprints_hard_hat.png",
+    "description": "A construction worker or builder examining blueprints while holding a tool.",
+    "tags": [
+      "labor_day",
+      "construction",
+      "work"
+    ]
+  },
+  "construction_demolition_crane_hardhat.png": {
+    "filename": "construction_demolition_crane_hardhat.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/construction_demolition_crane_hardhat.png",
+    "description": "A construction worker operates a heavy excavator machine to dig and move rubble and debris.",
+    "tags": [
+      "construction",
+      "work",
+      "construction_site"
+    ]
+  },
+  "construction_worker_anvil_hammer.png": {
+    "filename": "construction_worker_anvil_hammer.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/construction_worker_anvil_hammer.png",
+    "description": "A construction worker in a blue uniform holding a tool and carrying a metal tray or platform.",
+    "tags": [
+      "labor_day",
+      "construction",
+      "work"
+    ]
+  },
+  "construction_worker_blueprints_hardhat_2.png": {
+    "filename": "construction_worker_blueprints_hardhat_2.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/construction_worker_blueprints_hardhat_2.png",
+    "description": "A construction worker holding blueprints and plans while standing on a brick foundation.",
+    "tags": [
+      "construction",
+      "work",
+      "construction_site"
+    ]
+  },
+  "construction_worker_hot_sunny_day.png": {
+    "filename": "construction_worker_hot_sunny_day.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/construction_worker_hot_sunny_day.png",
+    "description": "A weather forecaster or surveyor in work clothes takes measurements outdoors on a sunny day near a bridge, checking equipment and wiping sweat from their brow.",
+    "tags": [
+      "spring",
+      "sunshine",
+      "weather_monitoring"
+    ]
+  },
+  "construction_worker_lumber_airplane.png": {
+    "filename": "construction_worker_lumber_airplane.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/construction_worker_lumber_airplane.png",
+    "description": "A bird holds a wooden plank while giving a thumbs up, with an airplane flying in the sky above.",
+    "tags": [
+      "sunshine",
+      "construction",
+      "work"
+    ]
+  },
+  "construction_worker_wheelbarrow_hardhat.png": {
+    "filename": "construction_worker_wheelbarrow_hardhat.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/construction_worker_wheelbarrow_hardhat.png",
+    "description": "A construction worker in an orange jacket and hard hat pushes a wheelbarrow full of materials.",
+    "tags": [
+      "four_twenty",
+      "spring",
+      "construction"
+    ]
+  },
+  "county_city_census_worker.png": {
+    "filename": "county_city_census_worker.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/county_city_census_worker.png",
+    "description": "A bird in a green coat holds a clipboard and measuring instruments, appearing to conduct a scientific or surveying measurement.",
+    "tags": [
+      "surveying",
+      "work",
+      "measuring"
+    ]
+  },
+  "cricket_bat_batting_sports.png": {
+    "filename": "cricket_bat_batting_sports.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/cricket_bat_batting_sports.png",
+    "description": "A cricket player in blue uniform holding a bat in batting stance.",
+    "tags": [
+      "cricket",
+      "sports",
+      "baseball"
+    ]
+  },
+  "cycling_helmet_pink_jersey.png": {
+    "filename": "cycling_helmet_pink_jersey.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/cycling_helmet_pink_jersey.png",
+    "description": "A bird rides a bicycle while wearing a helmet and winter clothing, with cookies scattered below.",
+    "tags": [
+      "winter",
+      "cold",
+      "cookies"
+    ]
+  },
+  "deer_hunting_trophy_mount.png": {
+    "filename": "deer_hunting_trophy_mount.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/deer_hunting_trophy_mount.png",
+    "description": "A surprised bird posing with a deer that has large antlers.",
+    "tags": [
+      "deer"
+    ]
+  },
+  "diesel_fuel_can_work_boots.png": {
+    "filename": "diesel_fuel_can_work_boots.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/diesel_fuel_can_work_boots.png",
+    "description": "A character carrying a large wrapped present or package labeled 'GIFT'",
+    "tags": [
+      "christmas_day",
+      "christmas_eve"
+    ]
+  },
+  "doctor_lab_coat_money_bag.png": {
+    "filename": "doctor_lab_coat_money_bag.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/doctor_lab_coat_money_bag.png",
+    "description": "A bird dressed as a doctor or scientist holding a clipboard and a money bag with a dollar sign.",
+    "tags": [
+      "medical",
+      "work",
+      "money"
+    ]
+  },
+  "dog_show_first_place_ribbon_2.png": {
+    "filename": "dog_show_first_place_ribbon_2.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/dog_show_first_place_ribbon_2.png",
+    "description": "A person rides on a dog's back while holding up a small action figure toy with excitement.",
+    "tags": [
+      "spring",
+      "sunshine",
+      "dog"
+    ]
+  },
+  "driving_red_car_seatbelt.png": {
+    "filename": "driving_red_car_seatbelt.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/driving_red_car_seatbelt.png",
+    "description": "A cartoon bird driving a small red car.",
+    "tags": [
+      "driving",
+      "traveling"
+    ]
+  },
+  "driving_red_convertible_car.png": {
+    "filename": "driving_red_convertible_car.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/driving_red_convertible_car.png",
+    "description": "A person in a red car is using a telescope to look at something in the distance.",
+    "tags": [
+      "traveling",
+      "road",
+      "exploring"
+    ]
+  },
+  "earth_day_globe_hug_trees.png": {
+    "filename": "earth_day_globe_hug_trees.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/earth_day_globe_hug_trees.png",
+    "description": "A bird holds a globe while riding a unicycle in a park with trees and grass.",
+    "tags": [
+      "spring",
+      "sunshine",
+      "traveling"
+    ]
+  },
+  "easter_egg_dyeing_bunny_ears.png": {
+    "filename": "easter_egg_dyeing_bunny_ears.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/easter_egg_dyeing_bunny_ears.png",
+    "description": "A cheerful character emerges from a large pot of gold liquid, holding a shovel and ladle while celebrating.",
+    "tags": [
+      "st_patricks_day"
+    ]
+  },
+  "elderly_man_join_up_banner_cane.png": {
+    "filename": "elderly_man_join_up_banner_cane.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/elderly_man_join_up_banner_cane.png",
+    "description": "A bird enthusiastically recruits new members while holding a banner and walking stick.",
+    "tags": [
+      "recruiting",
+      "membership",
+      "joining"
+    ]
+  },
+  "elephant_trunk_ride.png": {
+    "filename": "elephant_trunk_ride.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/elephant_trunk_ride.png",
+    "description": "A large elephant holds a tiny bird in its trunk.",
+    "tags": [
+      "elephant"
+    ]
+  },
+  "expensive_restaurant_waiter_steak.png": {
+    "filename": "expensive_restaurant_waiter_steak.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/expensive_restaurant_waiter_steak.png",
+    "description": "A bird character dressed as a chef holding a steaming hot dish and wearing an apron.",
+    "tags": [
+      "hot",
+      "cooking",
+      "kitchen"
+    ]
+  },
+  "farmer_harvest_vegetables_straw_hat.png": {
+    "filename": "farmer_harvest_vegetables_straw_hat.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/farmer_harvest_vegetables_straw_hat.png",
+    "description": "A cheerful character holds a cardboard box filled with fresh vegetables and groceries.",
+    "tags": [
+      "vegetables",
+      "shopping",
+      "gardening"
+    ]
+  },
+  "farmer_overalls_pitchfork_straw_hat.png": {
+    "filename": "farmer_overalls_pitchfork_straw_hat.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/farmer_overalls_pitchfork_straw_hat.png",
+    "description": "A farmer stands in overalls holding a pitchfork and rake, ready for farm work.",
+    "tags": [
+      "spring",
+      "farming",
+      "work"
+    ]
+  },
+  "farmer_overalls_straw_hat_corn.png": {
+    "filename": "farmer_overalls_straw_hat_corn.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/farmer_overalls_straw_hat_corn.png",
+    "description": "A cheerful bird character dressed as a farmer wearing overalls and a straw hat, holding up a fresh green vegetable with both hands raised in celebration.",
+    "tags": [
+      "spring",
+      "sunshine",
+      "vegetable"
+    ]
+  },
+  "farmer_produce_basket_for_sale.png": {
+    "filename": "farmer_produce_basket_for_sale.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/farmer_produce_basket_for_sale.png",
+    "description": "A cheerful character holds a basket of fresh produce and displays a sign for farmers market or harvest.",
+    "tags": [
+      "summer",
+      "sunshine",
+      "vegetables"
+    ]
+  },
+  "fish_dinner_formal_dining.png": {
+    "filename": "fish_dinner_formal_dining.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/fish_dinner_formal_dining.png",
+    "description": "A bird is bathing in a tub of water with a fish swimming inside.",
+    "tags": [
+      "fish",
+      "bathing",
+      "bathroom"
+    ]
+  },
+  "fishing_catch_overalls.png": {
+    "filename": "fishing_catch_overalls.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/fishing_catch_overalls.png",
+    "description": "A bird holds a fishing rod with a fish on the line while wearing casual outdoor clothing.",
+    "tags": [
+      "fish",
+      "fishing"
+    ]
+  },
+  "fishing_catch_rod_waders.png": {
+    "filename": "fishing_catch_rod_waders.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/fishing_catch_rod_waders.png",
+    "description": "A fisherman proudly displays a freshly caught salmon while holding a fishing rod.",
+    "tags": [
+      "summer",
+      "fish",
+      "fishing"
+    ]
+  },
+  "flood_basket_rescue_straw_hat.png": {
+    "filename": "flood_basket_rescue_straw_hat.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/flood_basket_rescue_straw_hat.png",
+    "description": "A cheerful bird sits in a wooden basket surrounded by splashing water, waving enthusiastically.",
+    "tags": [
+      "summer",
+      "water",
+      "fishing"
+    ]
+  },
+  "flying_drone_remote_control.png": {
+    "filename": "flying_drone_remote_control.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/flying_drone_remote_control.png",
+    "description": "A bird operates a flying drone with a remote control while taking measurements.",
+    "tags": [
+      "flying",
+      "work",
+      "measuring"
+    ]
+  },
+  "football_jersey_ir_catching.png": {
+    "filename": "football_jersey_ir_catching.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/football_jersey_ir_catching.png",
+    "description": "A cheerful character wearing a basketball uniform with the number 16, holding a tennis racket above their head.",
+    "tags": [
+      "basketball",
+      "sports",
+      "tennis"
+    ]
+  },
+  "football_jersey_number_28.png": {
+    "filename": "football_jersey_number_28.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/football_jersey_number_28.png",
+    "description": "A cartoon bird character wearing a blue sports jersey with the number 28, standing in a cheerful pose.",
+    "tags": [
+      "football",
+      "sports"
+    ]
+  },
+  "football_player_bleachers_sports.png": {
+    "filename": "football_player_bleachers_sports.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/football_player_bleachers_sports.png",
+    "description": "A bird character stands on a wooden plank holding an axe, appearing ready to chop or work.",
+    "tags": [
+      "woodworking",
+      "work",
+      "chopping"
+    ]
+  },
+  "football_question_stl_jersey.png": {
+    "filename": "football_question_stl_jersey.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/football_question_stl_jersey.png",
+    "description": "A bird wearing an STL sports jersey holds up a football with a confused expression.",
+    "tags": [
+      "football"
+    ]
+  },
+  "formal_attire_bowtie_pointing.png": {
+    "filename": "formal_attire_bowtie_pointing.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/formal_attire_bowtie_pointing.png",
+    "description": "The Weatherbird is pointing to the right with an enthusiastic expression.",
+    "tags": [
+      "pointing",
+      "gesturing"
+    ]
+  },
+  "fourth_of_july_fireworks_box.png": {
+    "filename": "fourth_of_july_fireworks_box.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/fourth_of_july_fireworks_box.png",
+    "description": "A child playing a drum while a small animal watches from below.",
+    "tags": [
+      "music"
+    ]
+  },
+  "frustrated_windy_hat_blown_off.png": {
+    "filename": "frustrated_windy_hat_blown_off.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/frustrated_windy_hat_blown_off.png",
+    "description": "A cheerful bird character enthusiastically holding a red sports team cap while walking on grass.",
+    "tags": [
+      "spring",
+      "sunshine",
+      "baseball"
+    ]
+  },
+  "frustrated_winter_snow_shoveling.png": {
+    "filename": "frustrated_winter_snow_shoveling.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/frustrated_winter_snow_shoveling.png",
+    "description": "A bird in winter clothing sits atop a snow-covered mound, holding a shovel with fresh snow on it.",
+    "tags": [
+      "winter",
+      "snow",
+      "shoveling"
+    ]
+  },
+  "gas_pump_expensive_fuel.png": {
+    "filename": "gas_pump_expensive_fuel.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/gas_pump_expensive_fuel.png",
+    "description": "A bird operates an old-fashioned computer or electronic device with a keyboard and monitor.",
+    "tags": [
+      "computing",
+      "technology",
+      "working"
+    ]
+  },
+  "golf_sand_trap_bunker.png": {
+    "filename": "golf_sand_trap_bunker.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/golf_sand_trap_bunker.png",
+    "description": "A bird perched on a split tree branch or log.",
+    "tags": [
+      "forest",
+      "outdoors"
+    ]
+  },
+  "golf_swing_drive_sign.png": {
+    "filename": "golf_swing_drive_sign.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/golf_swing_drive_sign.png",
+    "description": "A bird plays golf on a course, swinging a club at a ball on the grass.",
+    "tags": [
+      "sunshine",
+      "golf",
+      "golfing"
+    ]
+  },
+  "good_luck_henry_businessman_briefcase.png": {
+    "filename": "good_luck_henry_businessman_briefcase.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/good_luck_henry_businessman_briefcase.png",
+    "description": "A man in business attire holds a jar of honey while reading a document labeled 'HONEY'.",
+    "tags": [
+      "honey",
+      "reading",
+      "work"
+    ]
+  },
+  "graduation_cap_basketball_baseball.png": {
+    "filename": "graduation_cap_basketball_baseball.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/graduation_cap_basketball_baseball.png",
+    "description": "A bird celebrating graduation while holding a diploma and basketball.",
+    "tags": [
+      "basketball",
+      "graduation"
+    ]
+  },
+  "graduation_cap_diploma_ceremony.png": {
+    "filename": "graduation_cap_diploma_ceremony.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/graduation_cap_diploma_ceremony.png",
+    "description": "A bird character wearing graduation cap and gown holding a diploma and books.",
+    "tags": [
+      "reading",
+      "graduation",
+      "studying"
+    ]
+  },
+  "graduation_cap_gown_diploma_2.png": {
+    "filename": "graduation_cap_gown_diploma_2.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/graduation_cap_gown_diploma_2.png",
+    "description": "A bird in business attire holds a document in one hand and gestures with one finger raised in the other hand.",
+    "tags": [
+      "work",
+      "business"
+    ]
+  },
+  "graduation_cap_gown_diploma_3.png": {
+    "filename": "graduation_cap_gown_diploma_3.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/graduation_cap_gown_diploma_3.png",
+    "description": "A graduate bird celebrating with a diploma and thumbs up gesture.",
+    "tags": [
+      "graduation",
+      "school",
+      "education"
+    ]
+  },
+  "graduation_cap_gown_diploma_2_2.png": {
+    "filename": "graduation_cap_gown_diploma_2_2.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/graduation_cap_gown_diploma_2_2.png",
+    "description": "A bird character wearing graduation cap and gown gives a thumbs up gesture.",
+    "tags": [
+      "graduation"
+    ]
+  },
+  "graduation_cap_gown_vouchers.png": {
+    "filename": "graduation_cap_gown_vouchers.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/graduation_cap_gown_vouchers.png",
+    "description": "A graduate in cap and gown holding a box of vouchers with a stressed expression.",
+    "tags": [
+      "graduation",
+      "school"
+    ]
+  },
+  "graduation_cap_stack_of_papers_gavel.png": {
+    "filename": "graduation_cap_stack_of_papers_gavel.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/graduation_cap_stack_of_papers_gavel.png",
+    "description": "A character struggles while carrying a towering stack of books and papers.",
+    "tags": [
+      "back_to_school",
+      "reading",
+      "school"
+    ]
+  },
+  "graduation_computer_class_of_08.png": {
+    "filename": "graduation_computer_class_of_08.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/graduation_computer_class_of_08.png",
+    "description": "A computer monitor displays a smiling character wearing a graduation cap, with a diploma and 'CLASS OF 08' label visible.",
+    "tags": [
+      "graduation",
+      "school",
+      "education"
+    ]
+  },
+  "graduation_jeff_city_papers.png": {
+    "filename": "graduation_jeff_city_papers.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/graduation_jeff_city_papers.png",
+    "description": "A character is overwhelmed by stacks of papers and documents while appearing cheerful and energetic.",
+    "tags": [
+      "paperwork",
+      "work",
+      "office"
+    ]
+  },
+  "graduation_megaphone_announcement.png": {
+    "filename": "graduation_megaphone_announcement.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/graduation_megaphone_announcement.png",
+    "description": "A figure in business attire playing a brass instrument with musical notes floating nearby.",
+    "tags": [
+      "music",
+      "work"
+    ]
+  },
+  "graduation_report_card_a_plus.png": {
+    "filename": "graduation_report_card_a_plus.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/graduation_report_card_a_plus.png",
+    "description": "A character celebrates graduation while holding a diploma and wearing a mortarboard cap.",
+    "tags": [
+      "graduation",
+      "school",
+      "education"
+    ]
+  },
+  "grocery_shopping_paper_bag.png": {
+    "filename": "grocery_shopping_paper_bag.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/grocery_shopping_paper_bag.png",
+    "description": "A person carrying a large fish and groceries in a shopping bag.",
+    "tags": [
+      "fish",
+      "fishing",
+      "shopping"
+    ]
+  },
+  "hiking_backpack_map_adventure.png": {
+    "filename": "hiking_backpack_map_adventure.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/hiking_backpack_map_adventure.png",
+    "description": "A cheerful character carrying a backpack and holding a flower while standing outdoors on grass.",
+    "tags": [
+      "spring",
+      "sunshine",
+      "traveling"
+    ]
+  },
+  "hip_hop_style_red_cap_sneakers.png": {
+    "filename": "hip_hop_style_red_cap_sneakers.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/hip_hop_style_red_cap_sneakers.png",
+    "description": "A bird character dressed warmly in winter clothing, holding a book and appearing to be studying or reading.",
+    "tags": [
+      "winter",
+      "cold",
+      "reading"
+    ]
+  },
+  "holiday_shopping_bags_gifts.png": {
+    "filename": "holiday_shopping_bags_gifts.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/holiday_shopping_bags_gifts.png",
+    "description": "A well-dressed bird character carrying luggage and appearing to travel or move about.",
+    "tags": [
+      "traveling",
+      "moving"
+    ]
+  },
+  "ice_cream_cone_summer_treat.png": {
+    "filename": "ice_cream_cone_summer_treat.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/ice_cream_cone_summer_treat.png",
+    "description": "A person holds up a baby while standing outdoors on a sunny day.",
+    "tags": [
+      "spring",
+      "sunshine",
+      "childcare"
+    ]
+  },
+  "indiana_jones_whip_adventure.png": {
+    "filename": "indiana_jones_whip_adventure.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/indiana_jones_whip_adventure.png",
+    "description": "A cartoon bird character dressed as a cowboy or whip-cracker, holding a lasso and striking a confident pose.",
+    "tags": [
+      "lasso",
+      "western",
+      "whip_cracking"
+    ]
+  },
+  "iron_man_superhero_costume.png": {
+    "filename": "iron_man_superhero_costume.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/iron_man_superhero_costume.png",
+    "description": "A cheerful bird character in a bright pink outfit holding a smaller version of itself while giving a thumbs up gesture.",
+    "tags": [
+      "cartoon",
+      "humor"
+    ]
+  },
+  "jeff_sign_briefcase_papers_rushing.png": {
+    "filename": "jeff_sign_briefcase_papers_rushing.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/jeff_sign_briefcase_papers_rushing.png",
+    "description": "A cartoon character in business attire is moving boxes and carrying a sign with the name JEFF, suggesting a job change or office relocation.",
+    "tags": [
+      "moving",
+      "work",
+      "office"
+    ]
+  },
+  "jogging_exercise_sweatsuit_running.png": {
+    "filename": "jogging_exercise_sweatsuit_running.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/jogging_exercise_sweatsuit_running.png",
+    "description": "A bird in a blue outfit with a pink scarf running or walking quickly with an energetic stride.",
+    "tags": [
+      "running",
+      "walking"
+    ]
+  },
+  "laptop_old_tv_technology_contrast.png": {
+    "filename": "laptop_old_tv_technology_contrast.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/laptop_old_tv_technology_contrast.png",
+    "description": "A bird sits at a desk working on a laptop computer with a monitor nearby, surrounded by office equipment and cables.",
+    "tags": [
+      "working",
+      "work",
+      "office"
+    ]
+  },
+  "leap_day_february_calendar.png": {
+    "filename": "leap_day_february_calendar.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/leap_day_february_calendar.png",
+    "description": "A character jumps excitedly while holding a calendar displaying Leap Day.",
+    "tags": [
+      "leap_day"
+    ]
+  },
+  "lunar_eclipse_night_sky_stars.png": {
+    "filename": "lunar_eclipse_night_sky_stars.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/lunar_eclipse_night_sky_stars.png",
+    "description": "A bird scientist examines the moon through a telescope on a starry night.",
+    "tags": [
+      "winter",
+      "astronomy",
+      "science"
+    ]
+  },
+  "mail_carrier_postal_delivery.png": {
+    "filename": "mail_carrier_postal_delivery.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/mail_carrier_postal_delivery.png",
+    "description": "A mail carrier delivers letters and packages with an enthusiastic stride.",
+    "tags": [
+      "delivering",
+      "work",
+      "postal_service"
+    ]
+  },
+  "mardi_gras_jester_beads_soulard.png": {
+    "filename": "mardi_gras_jester_beads_soulard.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/mardi_gras_jester_beads_soulard.png",
+    "description": "A cheerful bird character holds a sign reading 'GO! TO BOULEVARD' while wearing a colorful jester-style hat with jingling bells.",
+    "tags": [
+      "mardi_gras"
+    ]
+  },
+  "mccain_campaign_sign_thumbs_up.png": {
+    "filename": "mccain_campaign_sign_thumbs_up.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/mccain_campaign_sign_thumbs_up.png",
+    "description": "A political campaign scene showing a man in a blue suit holding a campaign sign and giving a thumbs up gesture.",
+    "tags": [
+      "election_day",
+      "campaigning",
+      "politics"
+    ]
+  },
+  "medal_of_honor_military_tribute.png": {
+    "filename": "medal_of_honor_military_tribute.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/medal_of_honor_military_tribute.png",
+    "description": "A bird athlete proudly displays a gold medal while wearing a red baseball cap and athletic outfit.",
+    "tags": [
+      "summer",
+      "sunshine",
+      "baseball"
+    ]
+  },
+  "military_soldier_map_reading.png": {
+    "filename": "military_soldier_map_reading.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/military_soldier_map_reading.png",
+    "description": "A person in winter clothing holds a large wrapped gift box.",
+    "tags": [
+      "christmas_day",
+      "christmas_eve"
+    ]
+  },
+  "money_bag_plant_growing.png": {
+    "filename": "money_bag_plant_growing.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/money_bag_plant_growing.png",
+    "description": "A bird holds up a money bag with a plant growing from it, suggesting financial growth or investment returns.",
+    "tags": [
+      "investing",
+      "finance",
+      "gardening"
+    ]
+  },
+  "mothers_day_gift_heart.png": {
+    "filename": "mothers_day_gift_heart.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/mothers_day_gift_heart.png",
+    "description": "A cheerful character holds a wrapped gift box with a bow while hearts float above and gift-related papers scattered around.",
+    "tags": [
+      "valentines_day",
+      "christmas_day"
+    ]
+  },
+  "mouse_autograph_clipboard_fan.png": {
+    "filename": "mouse_autograph_clipboard_fan.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/mouse_autograph_clipboard_fan.png",
+    "description": "A large bird in a white coat holds a clipboard while instructing a smaller mouse character who appears to be demonstrating or practicing a baseball swing.",
+    "tags": [
+      "mouse",
+      "baseball",
+      "coaching"
+    ]
+  },
+  "moving_box_packing_mohist.png": {
+    "filename": "moving_box_packing_mohist.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/moving_box_packing_mohist.png",
+    "description": "A bird sits inside a cardboard box labeled 'MOVING' with packing materials around it.",
+    "tags": [
+      "moving",
+      "packing"
+    ]
+  },
+  "muscular_bodybuilder_flexing_pose.png": {
+    "filename": "muscular_bodybuilder_flexing_pose.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/muscular_bodybuilder_flexing_pose.png",
+    "description": "A muscular bird flexing and showing off strength with an excited, confident expression.",
+    "tags": []
+  },
+  "nighttime_pajamas_moon_sleepy.png": {
+    "filename": "nighttime_pajamas_moon_sleepy.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/nighttime_pajamas_moon_sleepy.png",
+    "description": "A nurse in medical scrubs holds a syringe under a crescent moon and starry night sky.",
+    "tags": [
+      "medical",
+      "healthcare"
+    ]
+  },
+  "no_more_snow_protest_sign_winter.png": {
+    "filename": "no_more_snow_protest_sign_winter.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/no_more_snow_protest_sign_winter.png",
+    "description": "A bird holds a sign protesting against snow during winter weather.",
+    "tags": [
+      "winter",
+      "snow",
+      "cold"
+    ]
+  },
+  "office_computer_waving_bowtie.png": {
+    "filename": "office_computer_waving_bowtie.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/office_computer_waving_bowtie.png",
+    "description": "A bird happily operates a toaster that is launching toast into the air.",
+    "tags": [
+      "toast",
+      "cooking",
+      "kitchen"
+    ]
+  },
+  "orchestra_conductor_music_notes.png": {
+    "filename": "orchestra_conductor_music_notes.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/orchestra_conductor_music_notes.png",
+    "description": "A cheerful bird character conducting music with both hands raised, surrounded by musical notes.",
+    "tags": [
+      "music",
+      "conducting"
+    ]
+  },
+  "oscar_award_tuxedo_sunglasses.png": {
+    "filename": "oscar_award_tuxedo_sunglasses.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/oscar_award_tuxedo_sunglasses.png",
+    "description": "A celebratory figure holding an Oscar award statue with both thumbs up, wearing sunglasses and formal attire.",
+    "tags": [
+      "award",
+      "celebration",
+      "entertainment"
+    ]
+  },
+  "painting_yellow_flowers_vase.png": {
+    "filename": "painting_yellow_flowers_vase.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/painting_yellow_flowers_vase.png",
+    "description": "A bird holds up a framed picture of yellow flowers in a vase while sitting at a desk.",
+    "tags": [
+      "spring",
+      "work",
+      "art"
+    ]
+  },
+  "pest_control_spray_ant.png": {
+    "filename": "pest_control_spray_ant.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/pest_control_spray_ant.png",
+    "description": "A person in fishing attire stands holding a fishing rod and tackle box with a small fish on the line.",
+    "tags": [
+      "spring",
+      "fish",
+      "fishing"
+    ]
+  },
+  "pink_outfit_waving_spring.png": {
+    "filename": "pink_outfit_waving_spring.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/pink_outfit_waving_spring.png",
+    "description": "A cheerful cartoon bird flexing its arm muscle in a confident, strong pose while wearing pink clothing and sneakers.",
+    "tags": []
+  },
+  "pink_pig_for_sale.png": {
+    "filename": "pink_pig_for_sale.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/pink_pig_for_sale.png",
+    "description": "A piggy bank with a 'for sale' sign is being held up for display.",
+    "tags": [
+      "pig",
+      "shopping",
+      "business"
+    ]
+  },
+  "pony_petting_grassy_field.png": {
+    "filename": "pony_petting_grassy_field.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/pony_petting_grassy_field.png",
+    "description": "A person stands in a grassy outdoor area petting or interacting with a horse.",
+    "tags": [
+      "spring",
+      "sunshine",
+      "horse"
+    ]
+  },
+  "rainy_day_trenchcoat_puddle.png": {
+    "filename": "rainy_day_trenchcoat_puddle.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/rainy_day_trenchcoat_puddle.png",
+    "description": "A bird stands in falling snow wearing a heavy coat and hat, shivering in cold weather.",
+    "tags": [
+      "winter",
+      "snow",
+      "cold"
+    ]
+  },
+  "rainy_day_umbrella_raincoat_2.png": {
+    "filename": "rainy_day_umbrella_raincoat_2.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/rainy_day_umbrella_raincoat_2.png",
+    "description": "A figure stands in heavy rain while holding an umbrella, with water pooling at their feet.",
+    "tags": [
+      "rain"
+    ]
+  },
+  "reading_newspaper_singles_ads.png": {
+    "filename": "reading_newspaper_singles_ads.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/reading_newspaper_singles_ads.png",
+    "description": "A person holding a clipboard with a schedule or checklist, appearing to be organizing or planning tasks.",
+    "tags": [
+      "planning",
+      "work",
+      "organizing"
+    ]
+  },
+  "reading_the_ville_newspaper.png": {
+    "filename": "reading_the_ville_newspaper.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/reading_the_ville_newspaper.png",
+    "description": "A bird reading a large newspaper while surrounded by stacked newspapers and debris.",
+    "tags": [
+      "reading",
+      "work",
+      "news"
+    ]
+  },
+  "restaurant_menu_lets_eat_dining.png": {
+    "filename": "restaurant_menu_lets_eat_dining.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/restaurant_menu_lets_eat_dining.png",
+    "description": "A bird holds up a menu while standing next to a sign advertising dining times.",
+    "tags": [
+      "cooking",
+      "restaurant",
+      "dining"
+    ]
+  },
+  "robot_dog_pet_technology.png": {
+    "filename": "robot_dog_pet_technology.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/robot_dog_pet_technology.png",
+    "description": "A bird operates a complicated mechanical device with gears, levers, and a red alert light on top.",
+    "tags": [
+      "tinkering",
+      "work",
+      "inventing"
+    ]
+  },
+  "rocket_launch_countdown.png": {
+    "filename": "rocket_launch_countdown.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/rocket_launch_countdown.png",
+    "description": "A cartoon bird character holds a large rocket while standing on a launch pad with an explosion effect nearby.",
+    "tags": [
+      "space_exploration",
+      "space"
+    ]
+  },
+  "royal_wedding_bride_crown_bouquet.png": {
+    "filename": "royal_wedding_bride_crown_bouquet.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/royal_wedding_bride_crown_bouquet.png",
+    "description": "A bride in a white wedding dress holding a bouquet of flowers and wearing a golden crown, depicted in a cheerful and playful style.",
+    "tags": [
+      "wedding",
+      "bride"
+    ]
+  },
+  "running_marathon_race_number_one.png": {
+    "filename": "running_marathon_race_number_one.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/running_marathon_race_number_one.png",
+    "description": "A cartoon bird character jogging or running in athletic clothing with a determined expression.",
+    "tags": [
+      "running",
+      "exercise",
+      "health"
+    ]
+  },
+  "safari_ranger_prairie_dog_welcome.png": {
+    "filename": "safari_ranger_prairie_dog_welcome.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/safari_ranger_prairie_dog_welcome.png",
+    "description": "A park ranger welcomes children with a sign while a prairie dog stands nearby on a mound.",
+    "tags": [
+      "summer",
+      "prairie_dog",
+      "camping"
+    ]
+  },
+  "salvation_army_holiday_donation.png": {
+    "filename": "salvation_army_holiday_donation.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/salvation_army_holiday_donation.png",
+    "description": "A bird dressed as a detective or investigator holding a magnifying glass and examining a sign with a house symbol on it.",
+    "tags": [
+      "investigating",
+      "mystery",
+      "searching"
+    ]
+  },
+  "school_closed_sign_debris.png": {
+    "filename": "school_closed_sign_debris.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/school_closed_sign_debris.png",
+    "description": "A bird holds a \"School Closed\" sign with snow on the ground, indicating a winter snow day.",
+    "tags": [
+      "winter",
+      "snow",
+      "school"
+    ]
+  },
+  "sick_cold_flu_thermometer_tissues.png": {
+    "filename": "sick_cold_flu_thermometer_tissues.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/sick_cold_flu_thermometer_tissues.png",
+    "description": "A character in medical attire holding a stethoscope and thermometer.",
+    "tags": [
+      "medical"
+    ]
+  },
+  "speed_limit_sign_confused.png": {
+    "filename": "speed_limit_sign_confused.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/speed_limit_sign_confused.png",
+    "description": "A person stands next to a speed limit sign, appearing to be moving quickly or running.",
+    "tags": [
+      "running",
+      "traffic",
+      "street"
+    ]
+  },
+  "spring_allergies_sneezing_tissue.png": {
+    "filename": "spring_allergies_sneezing_tissue.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/spring_allergies_sneezing_tissue.png",
+    "description": "A bird character enthusiastically running while holding papers and sneezing or blowing wind.",
+    "tags": [
+      "wind",
+      "running",
+      "work"
+    ]
+  },
+  "spring_butterfly_catching.png": {
+    "filename": "spring_butterfly_catching.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/spring_butterfly_catching.png",
+    "description": "A person carrying a large bouquet of flowers while running or walking quickly.",
+    "tags": [
+      "valentines_day",
+      "mothers_day"
+    ]
+  },
+  "spring_cleaning_mop_bucket.png": {
+    "filename": "spring_cleaning_mop_bucket.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/spring_cleaning_mop_bucket.png",
+    "description": "A bird character dressed as a fisherman holding a fishing rod and bucket with a fresh catch, standing in water.",
+    "tags": [
+      "water",
+      "fish",
+      "fishing"
+    ]
+  },
+  "spring_gardening_shovel_worm.png": {
+    "filename": "spring_gardening_shovel_worm.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/spring_gardening_shovel_worm.png",
+    "description": "A character wearing a helmet and winter clothing stands next to a rocket, suggesting a space or scientific theme.",
+    "tags": [
+      "winter",
+      "space_exploration",
+      "science"
+    ]
+  },
+  "spring_muddy_puddle_boots.png": {
+    "filename": "spring_muddy_puddle_boots.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/spring_muddy_puddle_boots.png",
+    "description": "A person reads a newspaper while sitting outdoors in a garden setting with green plants and wooden furniture.",
+    "tags": [
+      "spring",
+      "sunshine",
+      "reading"
+    ]
+  },
+  "spring_red_tulips_newspaper_reading.png": {
+    "filename": "spring_red_tulips_newspaper_reading.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/spring_red_tulips_newspaper_reading.png",
+    "description": "A bird holds a newspaper labeled 'BIZ' while standing in a field of red tulips.",
+    "tags": [
+      "spring",
+      "gardening",
+      "work"
+    ]
+  },
+  "spring_tomato_harvest_sale.png": {
+    "filename": "spring_tomato_harvest_sale.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/spring_tomato_harvest_sale.png",
+    "description": "A cheerful character holds a large basket overflowing with fresh red apples or tomatoes at a farmers market or farm stand.",
+    "tags": [
+      "fall",
+      "apples",
+      "farming"
+    ]
+  },
+  "st_patricks_day_leprechaun_shamrock.png": {
+    "filename": "st_patricks_day_leprechaun_shamrock.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/st_patricks_day_leprechaun_shamrock.png",
+    "description": "A cheerful bird character dressed in green and orange holds a drink while displaying a four-leaf clover, celebrating in a festive manner.",
+    "tags": [
+      "st_patricks_day"
+    ]
+  },
+  "st_patricks_day_parade_newspaper.png": {
+    "filename": "st_patricks_day_parade_newspaper.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/st_patricks_day_parade_newspaper.png",
+    "description": "A cheerful character holds a sign promoting a St. Patrick's Day parade while marching enthusiastically.",
+    "tags": [
+      "st_patricks_day"
+    ]
+  },
+  "stan_musial_number_6_retirement.png": {
+    "filename": "stan_musial_number_6_retirement.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/stan_musial_number_6_retirement.png",
+    "description": "A bird in patriotic attire holds a flag displaying the number 6.",
+    "tags": [
+      "fourth_of_july"
+    ]
+  },
+  "stl_rankings_list_confused.png": {
+    "filename": "stl_rankings_list_confused.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/stl_rankings_list_confused.png",
+    "description": "A bird holds a long list of St. Louis streets and addresses, appearing confused or overwhelmed by the information.",
+    "tags": [
+      "reading",
+      "work",
+      "city"
+    ]
+  },
+  "stressed_running_press_hat_flying.png": {
+    "filename": "stressed_running_press_hat_flying.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/stressed_running_press_hat_flying.png",
+    "description": "A cheerful bird character enthusiastically tosses a red cap in the air while standing on grass.",
+    "tags": [
+      "spring",
+      "sunshine",
+      "baseball"
+    ]
+  },
+  "student_driver_pink_car.png": {
+    "filename": "student_driver_pink_car.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/student_driver_pink_car.png",
+    "description": "A bird student drives a small red car with books and school supplies.",
+    "tags": [
+      "driving",
+      "school",
+      "back_to_school"
+    ]
+  },
+  "summer_barbecue_grill_straw_hat.png": {
+    "filename": "summer_barbecue_grill_straw_hat.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/summer_barbecue_grill_straw_hat.png",
+    "description": "A bird sits at a typewriter or printing press, appearing to be writing or working as a journalist.",
+    "tags": [
+      "writing",
+      "work",
+      "office"
+    ]
+  },
+  "summer_beach_sunglasses_swimsuit.png": {
+    "filename": "summer_beach_sunglasses_swimsuit.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/summer_beach_sunglasses_swimsuit.png",
+    "description": "A cheerful bird character stands with arms outstretched wearing red swim trunks and a necklace.",
+    "tags": [
+      "summer",
+      "sunshine",
+      "swimming"
+    ]
+  },
+  "summer_grilling_chef_hotdog.png": {
+    "filename": "summer_grilling_chef_hotdog.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/summer_grilling_chef_hotdog.png",
+    "description": "A cheerful character in a green apron holds a spatula and cooking utensil while cooking.",
+    "tags": [
+      "cooking",
+      "kitchen"
+    ]
+  },
+  "sunny_day_park_bench.png": {
+    "filename": "sunny_day_park_bench.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/sunny_day_park_bench.png",
+    "description": "A person is sawing through ice on a frozen surface.",
+    "tags": [
+      "winter",
+      "cold",
+      "fishing"
+    ]
+  },
+  "tee_ball_spring_baseball.png": {
+    "filename": "tee_ball_spring_baseball.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/tee_ball_spring_baseball.png",
+    "description": "A cheerful scene of baseball and outdoor summer recreation with equipment scattered on grass.",
+    "tags": [
+      "summer",
+      "sunshine",
+      "baseball"
+    ]
+  },
+  "texting_cellphone_baseball_cap.png": {
+    "filename": "texting_cellphone_baseball_cap.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/texting_cellphone_baseball_cap.png",
+    "description": "A bird character wearing casual clothing and a cap holds up a mobile phone or device.",
+    "tags": [
+      "photography",
+      "technology",
+      "texting"
+    ]
+  },
+  "thanksgiving_turkey_dinner_serving.png": {
+    "filename": "thanksgiving_turkey_dinner_serving.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/thanksgiving_turkey_dinner_serving.png",
+    "description": "A server or chef character holds a tray of steaming fried chicken in one hand and a cold beverage in the other.",
+    "tags": [
+      "fried_chicken",
+      "cooking",
+      "work"
+    ]
+  },
+  "toy_remote_control_truck.png": {
+    "filename": "toy_remote_control_truck.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/toy_remote_control_truck.png",
+    "description": "A bird is working with a calculator and toy train, appearing to do mathematical calculations.",
+    "tags": [
+      "tax_day",
+      "math",
+      "work"
+    ]
+  },
+  "toy_train_remote_control.png": {
+    "filename": "toy_train_remote_control.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/toy_train_remote_control.png",
+    "description": "A bird working on mathematical calculations while operating or examining a toy train engine.",
+    "tags": [
+      "math",
+      "work",
+      "working"
+    ]
+  },
+  "uncle_sam_space_shuttle_launch.png": {
+    "filename": "uncle_sam_space_shuttle_launch.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/uncle_sam_space_shuttle_launch.png",
+    "description": "Uncle Sam holds an American flag and points toward a rocket symbolizing space exploration and national progress.",
+    "tags": [
+      "traveling",
+      "patriotic",
+      "space"
+    ]
+  },
+  "uncle_sam_st_louis_flag_salute_2.png": {
+    "filename": "uncle_sam_st_louis_flag_salute_2.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/uncle_sam_st_louis_flag_salute_2.png",
+    "description": "A patriotic bird character holding the St. Louis flag and adjusting an Uncle Sam-style star-spangled top hat.",
+    "tags": [
+      "patriotic"
+    ]
+  },
+  "united_way_phone_donation.png": {
+    "filename": "united_way_phone_donation.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/united_way_phone_donation.png",
+    "description": "A bird in business attire holds a telephone handset while standing next to a United Way collection container, appearing to solicit donations.",
+    "tags": [
+      "fundraising",
+      "charity",
+      "office"
+    ]
+  },
+  "valentine_chef_heart_shaped_cake.png": {
+    "filename": "valentine_chef_heart_shaped_cake.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/valentine_chef_heart_shaped_cake.png",
+    "description": "A chef holds a large red heart-shaped object while wearing chef's whites and a chef's hat.",
+    "tags": [
+      "valentines_day"
+    ]
+  },
+  "valentines_day_cupid_bow_arrow_hearts.png": {
+    "filename": "valentines_day_cupid_bow_arrow_hearts.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/valentines_day_cupid_bow_arrow_hearts.png",
+    "description": "Cupid-dressed bird wielding a bow and arrow surrounded by floating hearts.",
+    "tags": [
+      "valentines_day"
+    ]
+  },
+  "valentines_day_love_heart_beer.png": {
+    "filename": "valentines_day_love_heart_beer.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/valentines_day_love_heart_beer.png",
+    "description": "A large red bird and a small character exchange a heart between them in a sweet moment of affection.",
+    "tags": [
+      "valentines_day"
+    ]
+  },
+  "veterans_day_military_salute_cane.png": {
+    "filename": "veterans_day_military_salute_cane.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/veterans_day_military_salute_cane.png",
+    "description": "A bird dressed in rain gear holding an umbrella while rain falls around it.",
+    "tags": [
+      "rain"
+    ]
+  },
+  "veterans_day_military_salute_flag.png": {
+    "filename": "veterans_day_military_salute_flag.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/veterans_day_military_salute_flag.png",
+    "description": "A bird in business attire salutes while holding an American flag, displaying patriotic pride.",
+    "tags": [
+      "work",
+      "patriotic"
+    ]
+  },
+  "voting_ballot_box_election.png": {
+    "filename": "voting_ballot_box_election.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/voting_ballot_box_election.png",
+    "description": "A person is hatching out of a large egg in a nest or container.",
+    "tags": [
+      "easter"
+    ]
+  },
+  "watching_tv_popcorn_armchair.png": {
+    "filename": "watching_tv_popcorn_armchair.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/watching_tv_popcorn_armchair.png",
+    "description": "A person sits in an armchair operating a computer or printer with apparent frustration.",
+    "tags": [
+      "computing",
+      "work",
+      "home"
+    ]
+  },
+  "welcome_to_blue_eye_sign.png": {
+    "filename": "welcome_to_blue_eye_sign.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/welcome_to_blue_eye_sign.png",
+    "description": "A cartoon character with an owl-like appearance holds a welcome sign for blue eyes.",
+    "tags": [
+      "owl",
+      "greeting",
+      "welcome"
+    ]
+  },
+  "welcome_to_plato_sign.png": {
+    "filename": "welcome_to_plato_sign.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/welcome_to_plato_sign.png",
+    "description": "A cheerful bird welcomes visitors to Plato with an enthusiastic greeting sign.",
+    "tags": [
+      "spring",
+      "sunshine",
+      "traveling"
+    ]
+  },
+  "welcome_to_the_hill_sign.png": {
+    "filename": "welcome_to_the_hill_sign.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/welcome_to_the_hill_sign.png",
+    "description": "A figure is shown cooking or grilling outdoors with a sign indicating a BBQ or grill setup.",
+    "tags": [
+      "summer",
+      "sunshine",
+      "bbq"
+    ]
+  },
+  "westminster_abbey_tourist_cameras.png": {
+    "filename": "westminster_abbey_tourist_cameras.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/westminster_abbey_tourist_cameras.png",
+    "description": "A bird carrying multiple cameras and filming equipment points toward a sign directing to Westminster Abbey.",
+    "tags": [
+      "photography",
+      "tourism",
+      "city"
+    ]
+  },
+  "windy_day_bracing_cold.png": {
+    "filename": "windy_day_bracing_cold.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/windy_day_bracing_cold.png",
+    "description": "A bird is sliding or slipping on a surface with motion lines indicating fast movement.",
+    "tags": [
+      "sliding"
+    ]
+  },
+  "winter_coat_snowflakes_cold.png": {
+    "filename": "winter_coat_snowflakes_cold.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/winter_coat_snowflakes_cold.png",
+    "description": "A character dressed in a tan raincoat and red scarf stands ready for wet weather.",
+    "tags": [
+      "fall",
+      "rain",
+      "winter"
+    ]
+  },
+  "winter_ice_salt_spreading.png": {
+    "filename": "winter_ice_salt_spreading.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/winter_ice_salt_spreading.png",
+    "description": "The bird is spreading salt on an icy surface during winter weather.",
+    "tags": [
+      "winter",
+      "cold",
+      "salt"
+    ]
+  },
+  "winter_school_backpack_cold.png": {
+    "filename": "winter_school_backpack_cold.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/winter_school_backpack_cold.png",
+    "description": "A bird bundled up in winter clothing with a knit hat, scarf, jacket, and mittens, appearing cold and shivering in snowy conditions.",
+    "tags": [
+      "winter",
+      "snow",
+      "cold"
+    ]
+  },
+  "winter_snow_shoveling_bundled_up_2.png": {
+    "filename": "winter_snow_shoveling_bundled_up_2.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/winter_snow_shoveling_bundled_up_2.png",
+    "description": "A bird bundled up in winter clothing holds a protest sign while shivering in the cold and snow.",
+    "tags": [
+      "winter",
+      "snow",
+      "protesting"
+    ]
+  },
+  "winter_wind_broken_umbrella.png": {
+    "filename": "winter_wind_broken_umbrella.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/winter_wind_broken_umbrella.png",
+    "description": "A bird character sits holding a fishing rod next to a bucket and fishing tackle.",
+    "tags": [
+      "fishing"
+    ]
+  },
+  "woman_wine_dinner_date.png": {
+    "filename": "woman_wine_dinner_date.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/woman_wine_dinner_date.png",
+    "description": "A person sitting at a table with a chemistry set and beakers, conducting a science experiment.",
+    "tags": [
+      "cooking",
+      "science",
+      "laboratory"
+    ]
+  },
+  "womens_rights_protest_sign.png": {
+    "filename": "womens_rights_protest_sign.png",
+    "url": "https://raw.githubusercontent.com/insomlea/dashboard/main/weatherbirds/womens_rights_protest_sign.png",
+    "description": "A figure in blue and white clothing holds a sign advocating for women's rights.",
+    "tags": [
+      "protesting",
+      "women's_rights",
+      "activism"
+    ]
   }
 }
